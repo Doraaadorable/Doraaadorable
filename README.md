@@ -1,7 +1,8 @@
 # Dora (Ziyi) Zhuang
 
 Applied machine learning for consumer and forensic analytics, with careful evaluation of where models hold up and where they don't.  
-MMA candidate, McGill University · BSc Mathematics, University of British Columbia
+MMA candidate, McGill University · BSc Mathematics, University of British Columbia  
+**Open to data science, machine learning and analytics roles.**
 
 [Portfolio](https://doraaadorable.github.io/) · [LinkedIn](https://www.linkedin.com/in/dora-zhuang) · [Email](mailto:ziyi.zhuang@mail.mcgill.ca)
 
