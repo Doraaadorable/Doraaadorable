@@ -1,22 +1,28 @@
 # Dora (Ziyi) Zhuang
 
-**Applied Machine Learning · Data Analytics · Responsible AI**
+Applied machine learning for consumer and forensic analytics, with careful evaluation of where models hold up and where they don't.  
+MMA candidate, McGill University · BSc Mathematics, University of British Columbia
 
-Master of Management in Analytics student at **McGill University**, with a BSc in **Mathematics** from the University of British Columbia. I work at the intersection of statistical modelling, machine learning, and practical decision-making, with interests in forensic analytics and consumer-focused applications.
+[Portfolio](https://doraaadorable.github.io/) · [LinkedIn](https://www.linkedin.com/in/dora-zhuang) · [Email](mailto:ziyi.zhuang@mail.mcgill.ca)
 
 ### Selected work
 
-- **[Footwear Impression Classification Under Occlusion](https://github.com/Doraaadorable/footwear-occlusion-robustness)**: occlusion augmentation raised accuracy under 80% masking from 54% to 95%, but only for the rectangle masks it was trained on; the gain vanished for irregular occluders and reversed under heavy noise. Pair-level splits, shortcut controls and a reproduction pipeline on public data.
-- **[ReMatch: ALDO Return-to-Resale](https://github.com/Doraaadorable/aldo-rematch)**: 2nd of 10 finalist teams at McGill's Bensadoun Retail Gen AI Hackathon with ALDO Group. As the team's modeller I built an agent that matches inspected returns to resale buyers under Python business rules, and afterwards added a model of when resale beats liquidation or donation. Public synthetic-data version with tests and CI; [case study](https://doraaadorable.github.io/aldo-case-study.html).
-- **[From Social Buzz to Box Office](https://github.com/Doraaadorable/social-buzz-to-box-office)**: can social signals improve cinema programming? Across 3,367 theatrical releases, models using only pre-release information (studio facts, a co-star network, CLIP poster features) reached 0.71 ROC-AUC in predicting which films earn 2.5× their budget; a retrospective Letterboxd snapshot (co-audience network and taste communities, review sentiment and topics) raised it to 0.84, while time-stamped pre-release Reddit buzz added little. Temporal train/test split, model selection by cross-validation, bootstrap intervals and a one-command reproduction script.
-- **[Texas Last Statements: Measuring Language](https://github.com/Doraaadorable/death-row-last-statements-nlp)**: a reproducible corpus of last statements and a study, with rules frozen before coding, of whether keyword, topic-model and LLM measures of apology and innocence claims match blind two-coder human coding. Being extended, with a faculty supervisor, to a BERT classifier trained on expert coding from a published study.
+**[ReMatch: ALDO Return-to-Resale](https://github.com/Doraaadorable/aldo-rematch)**  
+2nd of 10 finalist teams at McGill's Bensadoun Retail Gen AI Hackathon with ALDO Group. As the team's modeller I wrote the agent that matches inspected returns to opted-in resale buyers under Python business rules, then added a model of when resale beats liquidation or donation. [Case study](https://doraaadorable.github.io/aldo-case-study.html)
 
-### Tools and methods
+**[Footwear Impression Classification Under Occlusion](https://github.com/Doraaadorable/footwear-occlusion-robustness)**  
+With 80% of each impression masked by white rectangles, occlusion augmentation raised balanced accuracy from 54% to 95% on 16 held-out shoe pairs. The gain did not carry over to irregular occluders and reversed under heavy noise.
 
-**Languages & tools:** Python · SQL · MATLAB · Git · Jupyter · scikit-learn · LightGBM · PyTorch · Hugging Face Transformers · NetworkX
+**[From Social Buzz to Box Office](https://github.com/Doraaadorable/social-buzz-to-box-office)**  
+Do social signals add information for cinema programming? Across 3,367 releases, pre-release models reached 0.71 ROC-AUC in predicting which films earn 2.5× their budget; a retrospective 2026 Letterboxd snapshot raised this to 0.84, while time-stamped pre-release Reddit buzz added little.
 
-**Methods:** Statistical modelling · Classification · Regression · Time series · Model evaluation · NLP · Network analysis · Computer vision
+**[Texas Last Statements: Measuring Language](https://github.com/Doraaadorable/death-row-last-statements-nlp)**  
+Built a reproducible corpus of 480 last statements and froze a protocol testing whether keyword, topic-model and LLM measures of apology and innocence claims match blind two-coder human coding. Next: the human coding, and a BERT classifier on expert codes from a published study (under faculty review).
 
-### Connect
+**[Loan Default Prediction: Balancing Approval and Risk](https://github.com/Doraaadorable/lending_club_default_prediction)**  
+Approving the lowest-risk 80% of 2016 Lending Club loans, gradient boosting cut the default rate among approved loans to 19.5%, against 21.6% when ranking by FICO alone. Its ranking held up out of time, but its probabilities ran about 5 points low, a gap that only outcome monitoring caught.
 
-[Portfolio](https://doraaadorable.github.io/) · [LinkedIn](https://www.linkedin.com/in/dora-zhuang) · [Email](mailto:ziyi.zhuang@mail.mcgill.ca)
+**[When Can Monthly Crime Forecasts Be Trusted?](https://github.com/Doraaadorable/montreal-crime-forecast)**  
+Replayed six years of forecasts on 365,000 police-recorded incidents in Montréal. Models beat "same month last year" by 19%, but none caught the 2021 vehicle-theft surge, and 80% intervals covered only 50–61% of outcomes in 2020–21. [Interactive summary](https://doraaadorable.github.io/montreal-crime-forecast/)
+
+**Tools & methods:** Python · SQL · scikit-learn · LightGBM · PyTorch · Hugging Face Transformers · NetworkX · Git — classification, NLP, computer vision, network analysis, time-series forecasting, model evaluation
