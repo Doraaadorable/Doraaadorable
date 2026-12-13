@@ -9,7 +9,7 @@ MMA candidate, McGill University · BSc Mathematics, University of British Colum
 ### Selected work
 
 **[ReMatch: ALDO Return-to-Resale](https://github.com/Doraaadorable/aldo-rematch)**  
-**2nd of 10 finalist teams** at McGill's Bensadoun Retail Gen AI Hackathon with ALDO Group. As the team's modeller I wrote the agent that matches inspected returns to opted-in resale buyers under Python business rules, then added a model of when resale beats liquidation or donation. [Case study](https://doraaadorable.github.io/aldo-case-study.html)
+**2nd of 10 finalist teams** at McGill's Bensadoun Retail Gen AI Hackathon with ALDO Group. As the team's modeller I wrote the agent that matches inspected returns to opted-in resale buyers under Python business rules, then added a model of when resale beats liquidation or donation. [Live demo](https://rematch-demo.streamlit.app/) · [Case study](https://doraaadorable.github.io/aldo-case-study.html)
 
 **[Loan Default Prediction: Balancing Approval and Risk](https://github.com/Doraaadorable/lending_club_default_prediction)**  
 In a retrospective replay of 2016 Lending Club loans, selecting the lowest-risk 80% with gradient boosting gave a default rate among approved loans of **19.5%, vs. 21.6%** when ranking by FICO alone. Its ranking held up out of time, but its probabilities ran nearly 5 percentage points too low, a gap that only outcome monitoring caught.
